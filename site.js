@@ -104,6 +104,15 @@ const Site = {
   /** label shown next to every product: minimum order quantity */
   moqText(p) { const q = this.moq(p); return this.lang === "ar" ? "الحد الأدنى للطلب: " + this.num(q) + " " + this.unitN(p.unit, q) : "Minimum order: " + this.num(q) + " " + this.unitN(p.unit, q); },
   moqShort(p) { const q = this.moq(p); return this.lang === "ar" ? "أقل طلب " + this.num(q) + " " + this.unitN(p.unit, q) : "Min. " + this.num(q) + " " + this.unitN(p.unit, q); },
+  /* OOS_START: products shown as "Out of stock until further notice" (chemicals, electrical, industrial machinery, steel materials). Also used by tools/build-products.mjs */
+  oos: function (p) {
+    if (!p) return false;
+    if (/^(chemicals|electrical|machinery)$/.test(p.sector_code || "")) return true;
+    const n = String(p.name_en || "").toLowerCase();
+    return /\b(steel|stainless)\b/.test(n) && /(rebar|\bbars?\b|sheet|section|wire rope|pipe|fitting|flange|strapping)/.test(n);
+  },
+  /* OOS_END */
+  oosText() { return this.lang === "ar" ? "غير متوفر حاليا لحين إشعار آخر" : "Out of stock until further notice"; },
   /* MOQ_START: PGS supplies in bulk only. One rule for the whole site (also used by tools/build-products.mjs) */
   moq: (function () {
     const base = function(p) {
@@ -180,6 +189,7 @@ const Site = {
   saveList(l) { try { localStorage.setItem("pgs_quote", JSON.stringify(l)); } catch (e) {} this.renderHeaderDynamic(); document.dispatchEvent(new Event("listchange")); },
   addToList(item) {
     const l = this.list(); const key = item.id + "|" + (item.opts || []).join("|");
+    if (item.oos) return this.list();
     const m = Math.max(1, Number(item.moq) || 1); item.moq = m; item.qty = Math.max(m, Number(item.qty) || m);
     const ex = l.find((x) => x.key === key); if (ex) { ex.moq = m; ex.qty = Math.max(m, Number(ex.qty) + item.qty); } else l.push(Object.assign({ key }, item));
     this.saveList(l); this.toast(this.t("added") + ": " + (this.lang === "ar" ? item.name_ar : item.name_en));
@@ -277,8 +287,8 @@ const Site = {
     const specs = sl.map((s) => `<li title="${this.esc(this.lang === "ar" ? s.v_ar : s.v_en)}"><span>${this.esc(this.lang === "ar" ? s.k_ar : s.k_en)}</span><b>${this.esc(this.lang === "ar" ? s.v_ar : s.v_en)}</b></li>`).join("") + "<li></li>".repeat(Math.max(0, nSpec - sl.length));
     return `<article class="pc ${mode || ""}"><a class="pc-img" href="${this.purl(p)}" aria-hidden="true" tabindex="-1">${img ? `<img src="${this.esc(img)}" alt="" loading="lazy" />` : icon(p.category_icon || p.sector_icon || "box", 64)}</a>
       <div class="pc-body"><div class="pc-cat">${this.esc(this.pick(p, "category"))}</div><h3 title="${this.esc(name)}"><a href="${this.purl(p)}">${this.esc(name)}</a></h3><ul class="pc-specs">${specs}</ul>
-      <div class="pc-moq" title="${this.esc(this.moqText(p))}">${this.esc(this.moqShort(p))}</div>
-      <div class="pc-foot"><span class="pc-unit">${this.t("unit")}: ${this.esc(this.unit(p.unit))}</span><button class="btn sm" data-add="${p.id}">${icon("quote", 16)}<span>${this.t("add_quote")}</span></button></div></div></article>`;
+      ${this.oos(p) ? `<div class="pc-moq pc-oos">${this.esc(this.oosText())}</div>` : `<div class="pc-moq" title="${this.esc(this.moqText(p))}">${this.esc(this.moqShort(p))}</div>`}
+      <div class="pc-foot"><span class="pc-unit">${this.t("unit")}: ${this.esc(this.unit(p.unit))}</span>${this.oos(p) ? `<button class="btn sm" disabled aria-disabled="true">${this.lang === "ar" ? "غير متوفر" : "Out of stock"}</button>` : `<button class="btn sm" data-add="${p.id}">${icon("quote", 16)}<span>${this.t("add_quote")}</span></button>`}</div></div></article>`;
   },
   bindAdd(root, rows) {
     root.querySelectorAll("[data-add]").forEach((b) => b.onclick = () => { const p = rows.find((x) => x.id === b.dataset.add); if (p) this.addToList({ id: p.id, name_en: p.name_en, name_ar: p.name_ar, unit: p.unit, qty: this.moq(p), moq: this.moq(p), opts: [], opts_text_en: "", opts_text_ar: "", icon: p.category_icon, img: this.photo(p) }); b.classList.add("ok"); setTimeout(() => b.classList.remove("ok"), 1500); });
