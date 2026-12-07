@@ -109,7 +109,8 @@ const Site = {
     if (!p) return false;
     const OUT = ["chemicals", "electrical", "machinery", "lighting", "solar", "motors", "pumps", "welding", "hvac",
       "outdoor", "material_handling", "medical", "power_transmission", "electronics", "lubricants", "cutting_tools", "adhesives", "automotive", "test_measurement",
-      "hydraulics", "pneumatics", "paint", "sealing", "appliances", "agriculture", "building_finishes", "retail", "telecom"];
+      "hydraulics", "pneumatics", "paint", "sealing", "appliances", "agriculture", "building_finishes", "retail", "telecom",
+      "fasteners", "safety", "tools", "abrasives", "construction", "hardware", "oil_gas", "pharma", "marine", "glazing"];
     if (OUT.indexOf(p.sector_code || "") >= 0) return true;
     // anything made of steel or used for steel
     return /\b(steel|stainless)\b/i.test(String(p.name_en || ""));
