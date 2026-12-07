@@ -104,12 +104,12 @@ const Site = {
   /** label shown next to every product: minimum order quantity */
   moqText(p) { const q = this.moq(p); return this.lang === "ar" ? "الحد الأدنى للطلب: " + this.num(q) + " " + this.unitN(p.unit, q) : "Minimum order: " + this.num(q) + " " + this.unitN(p.unit, q); },
   moqShort(p) { const q = this.moq(p); return this.lang === "ar" ? "أقل طلب " + this.num(q) + " " + this.unitN(p.unit, q) : "Min. " + this.num(q) + " " + this.unitN(p.unit, q); },
-  /* OOS_START: products shown as "Out of stock until further notice" (chemicals, electrical, industrial machinery, steel materials). Also used by tools/build-products.mjs */
+  /* OOS_START: products shown as "Out of stock until further notice" (chemicals, electrical, lighting, solar, motors, pumps, welding, HVAC, machinery, anything steel). Also used by tools/build-products.mjs */
   oos: function (p) {
     if (!p) return false;
-    if (/^(chemicals|electrical|machinery)$/.test(p.sector_code || "")) return true;
-    const n = String(p.name_en || "").toLowerCase();
-    return /\b(steel|stainless)\b/.test(n) && /(rebar|\bbars?\b|sheet|section|wire rope|pipe|fitting|flange|strapping)/.test(n);
+    if (/^(chemicals|electrical|machinery|lighting|solar|motors|pumps|welding|hvac)$/.test(p.sector_code || "")) return true;
+    // anything made of steel or used for steel
+    return /\b(steel|stainless)\b/i.test(String(p.name_en || ""));
   },
   /* OOS_END */
   oosText() { return this.lang === "ar" ? "غير متوفر حاليا لحين إشعار آخر" : "Out of stock until further notice"; },
