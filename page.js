@@ -2,7 +2,7 @@
 (function () {
   let P; const S = window.Site;
   const tx = (o) => (o ? o[S.lang] || o.en : "");
-  let wa; const _wa = () => PALM.phone;
+  let wa; const _wa = () => PALM.whatsapp || PALM.phone;
   const selTxt = () => (S.lang === "ar" ? "اخترت هذا" : "You selected this");
   const picker = (list) => `<nav class="picker" aria-label="${S.lang === "ar" ? "اختر" : "Jump to"}">${list.map((x) => `<a class="pick" href="#${x.id}" data-id="${x.id}">${x.img ? `<span class="pick-img"><img src="${S.esc(S.thumb(x.img, 500))}" alt="" loading="lazy" /></span>` : ""}<span class="pick-ico">${icon(x.icon, 18)}</span><b>${S.esc(tx(x.h))}</b></a>`).join("")}</nav>`;
   /** Seasonal ranges shown in Offers: the ranges whose season is running now or starts soon */
@@ -52,9 +52,9 @@
     }
     if (P.faq) h += `<div class="faq">` + P.faq.map(([q, a]) => `<details><summary>${S.esc(tx(q))}</summary><p>${S.esc(tx(a))}</p></details>`).join("") + `</div>`;
     if (P.contact) h += `<div class="ct-grid"><div class="ct-cards">
-        <a class="ct-card" href="tel:${PALM.phone.replace(/\s/g, "")}">${icon("chat", 28)}<span>${S.t("c_call")}</span><b dir="ltr">${PALM.phone}</b></a>
-        <a class="ct-card" href="tel:${PALM.phone2.replace(/\s/g, "")}">${icon("chat", 28)}<span>${S.lang === "ar" ? "موبايل" : "Mobile"}</span><b dir="ltr">${PALM.phone2}</b></a>
-        <a class="ct-card" href="https://wa.me/${wa}">${icon("chat", 28)}<span>WhatsApp</span><b dir="ltr">${PALM.phone}</b></a>
+        <a class="ct-card" href="tel:${PALM.phone.replace(/\s/g, "")}">${icon("chat", 28)}<span>${S.t("c_call")}</span><b dir="ltr">${PALM.phone}</b>${S.nbtn("call")}</a>
+        <a class="ct-card" href="tel:${PALM.phone2.replace(/\s/g, "")}">${icon("chat", 28)}<span>${S.lang === "ar" ? "موبايل" : "Mobile"}</span><b dir="ltr">${PALM.phone2}</b>${S.nbtn("call")}</a>
+        <a class="ct-card" href="https://wa.me/${wa}">${icon("chat", 28)}<span>${S.t("c_wa")}</span><b dir="ltr">${PALM.whatsapp || PALM.phone}</b>${S.nbtn("wa")}</a>
         <a class="ct-card" href="mailto:${PALM.email}">${icon("paper", 28)}<span>${S.t("c_mail")}</span><b>${PALM.email}</b></a>
         <div class="ct-card">${icon("truck", 28)}<span>${S.lang === "ar" ? "مواعيد العمل" : "Working hours"}</span><b>${S.lang === "ar" ? "الأحد إلى الخميس، 9 ص إلى 6 م" : "Sunday to Thursday, 9 am to 6 pm"}</b></div>
         <div class="ct-card ct-social">${icon("chat", 28)}<span>${S.lang === "ar" ? "تابعنا" : "Follow us"}</span><b><a href="${PALM.linkedin}" target="_blank" rel="noopener">LinkedIn</a> · <a href="${PALM.facebook}" target="_blank" rel="noopener">Facebook</a> · <a href="${PALM.instagram}" target="_blank" rel="noopener">Instagram</a></b></div>

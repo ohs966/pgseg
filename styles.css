@@ -641,3 +641,18 @@ a.guide-link { color: inherit; text-decoration: none; }
 .oos-badge small { display: block; font-size: 12.5px; color: var(--muted); margin-top: 2px; line-height: 1.45; }
 .pc-oos { color: #B3261E; }
 .btn[disabled] { opacity: .55; cursor: not-allowed; }
+
+/* Call / WhatsApp buttons next to phone numbers */
+.nbtn { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 700; font-style: normal; line-height: 1.2; white-space: nowrap; text-decoration: none; color: #fff; }
+.nbtn svg { flex: none; }
+.nbtn.call { background: #1F3A5F; } .nbtn.wa { background: #1FAF55; }
+a.nbtn:hover { filter: brightness(1.1); }
+.numrow { display: inline-flex; align-items: center; gap: 8px; margin: 4px 14px 4px 0; }
+[dir=rtl] .numrow { margin: 4px 0 4px 14px; }
+.fcontact.fnums { display: flex; flex-wrap: wrap; align-items: center; }
+.fcontact .nbtn, .fcontact .nbtn span { color: #fff; }
+.fcontact .nbtn.call { background: #2E5A8A; }
+.crow { align-items: center; } .crow .crow-r { display: inline-flex; align-items: center; gap: 8px; color: inherit; }
+.crow .crow-r .nbtn span, .ct-card .nbtn span { color: #fff; font-size: 12.5px; }
+.ct-card .nbtn { justify-self: start; margin-top: 4px; }
+.fcontact a.nbtn { display: inline-flex; }

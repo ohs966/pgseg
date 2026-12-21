@@ -5,6 +5,7 @@ window.PALM = {
   supabaseAnonKey: "sb_publishable_bI8glK6s6T_UX5IWrvhJHQ_ThWSOp1j",
   phone: "+20 111 373 6556",
   phone2: "+20 101 394 8606",
+  whatsapp: "+20 120 088 8788", // WhatsApp chats go here; phone and phone2 are for calls
   email: "Sales@pgseg.com",
   linkedin: "https://www.linkedin.com/company/pgseg", instagram: "https://www.instagram.com/pgs.egypt/", facebook: "https://www.facebook.com/palmgeneralsupply.egypt", // paste profile links here and the icons appear in the footer
   partners: ["img/partners/1.png", "img/partners/2.png", "img/partners/3.png"],
@@ -116,6 +117,8 @@ const Site = {
     return /\b(steel|stainless)\b/i.test(String(p.name_en || ""));
   },
   /* OOS_END */
+  /** small Call / WhatsApp pill shown next to phone numbers; tag "a" makes it its own link */
+  nbtn(kind, href) { const ar = this.lang === "ar"; const ic = kind === "wa" ? '<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3z"/></svg>' : '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>'; const lab = kind === "wa" ? (ar ? "واتساب" : "WhatsApp") : (ar ? "اتصل" : "Call"); return href ? `<a class="nbtn ${kind}" href="${href}"${kind === "wa" ? ' target="_blank" rel="noopener"' : ""}>${ic}<span>${lab}</span></a>` : `<i class="nbtn ${kind}">${ic}<span>${lab}</span></i>`; },
   oosText() { return this.lang === "ar" ? "غير متوفر حاليا لحين إشعار آخر" : "Out of stock until further notice"; },
   /* MOQ_START: PGS supplies in bulk only. One rule for the whole site (also used by tools/build-products.mjs) */
   moq: (function () {
@@ -257,7 +260,7 @@ const Site = {
   },
   crumbs(items) { return `<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">${this.t("home")}</a>${items.map((x) => `<span aria-hidden="true">›</span>${x.href ? `<a href="${x.href}">${this.esc(x.label)}</a>` : `<span>${this.esc(x.label)}</span>`}`).join("")}</nav>`; },
   footer() {
-    const wa = PALM.phone.replace(/[^\d]/g, ""); const ar = this.lang === "ar";
+    const wa = (PALM.whatsapp || PALM.phone).replace(/[^\d]/g, ""); const ar = this.lang === "ar";
     const P = window.PAGES || {};
     const cols = (window.FOOT || []).map(([h, ls]) => `<div><h3>${this.esc(this.tx(h))}</h3>${ls.map(([k, l]) => `<a href="${k}.html">${this.esc(this.tx(l))}</a>`).join("")}</div>`).join("");
     const soc = [["LinkedIn", PALM.linkedin, '<path d="M6 9h4v12H6zM8 3a2 2 0 110 4 2 2 0 010-4zM13 9h4v2c1-1.5 2.5-2.3 4.5-2.3 3 0 4.5 2 4.5 5.8V21h-4v-6c0-1.8-.6-3-2.2-3-1.5 0-2.8 1-2.8 3v6h-4z" transform="scale(.9)"/>'], ["Instagram", PALM.instagram, '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/>'], ["Facebook", PALM.facebook, '<path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V11H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/>'], ["WhatsApp", "https://wa.me/" + wa, '<path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3zm4.7 12.6c-.2.6-1.2 1.1-1.7 1.2-.5.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.6-.3h.5c.1 0 .4 0 .6.4l.8 1.9c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.8.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/>']].filter((x) => x[1]).map(([n, u, d]) => `<a href="${u}" aria-label="${n}" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${d}</svg></a>`).join("");
@@ -266,7 +269,7 @@ const Site = {
       <div class="fbrand"><img src="img/pgs-logo-white.png" alt="PGS" width="44" height="44" /><span>${ar ? "بالم للتوريدات العامة" : "PALM GENERAL SUPPLY"}</span><p data-t="f_tag"></p>
         <form class="news" id="newsform"><label for="newsemail">${ar ? "اشترك في النشرة لتصلك العروض والمقالات الجديدة" : "Get new offers and articles by email"}</label><div class="news-row"><input id="newsemail" name="email" type="email" required dir="ltr" placeholder="name@company.com" /><button class="btn light sm" type="submit">${ar ? "اشترك" : "Sign up"}</button></div><p class="news-msg" id="newsmsg" role="status"></p></form>
         <div class="social">${soc}</div>
-        <p class="fcontact"><a href="tel:${PALM.phone.replace(/\s/g, "")}" dir="ltr">${PALM.phone}</a> · <a href="tel:${PALM.phone2.replace(/\s/g, "")}" dir="ltr">${PALM.phone2}</a> · <a href="mailto:${PALM.email}">${PALM.email}</a></p><p class="fcontact"><a class="frfx" href="rfq.html">${ar ? "أرسل طلب عرض سعر أو مقترح أو معلومات (RFQ / RFP / RFI)" : "Send an RFQ, RFP or RFI"} ›</a> · <a class="frfx" href="products.html">${ar ? "دليل كل المنتجات" : "All products A to Z"} ›</a></p></div>
+        <p class="fcontact fnums">${[PALM.phone, PALM.phone2].map((p) => `<span class="numrow"><a href="tel:${p.replace(/\s/g, "")}" dir="ltr">${p}</a>${this.nbtn("call", "tel:" + p.replace(/\s/g, ""))}</span>`).join("")}<span class="numrow"><a href="https://wa.me/${wa}" dir="ltr" target="_blank" rel="noopener">${PALM.whatsapp || PALM.phone}</a>${this.nbtn("wa", "https://wa.me/" + wa)}</span><span class="numrow"><a href="mailto:${PALM.email}">${PALM.email}</a></span></p><p class="fcontact"><a class="frfx" href="rfq.html">${ar ? "أرسل طلب عرض سعر أو مقترح أو معلومات (RFQ / RFP / RFI)" : "Send an RFQ, RFP or RFI"} ›</a> · <a class="frfx" href="products.html">${ar ? "دليل كل المنتجات" : "All products A to Z"} ›</a></p></div>
       <div><h3 data-t="f_pages"></h3><div id="footdeps"></div><a href="catalog.html">${ar ? "كل المنتجات" : "All products"} ›</a></div>
       ${cols}
     </div><div class="wrap foot-bot"><span>© ${new Date().getFullYear()} Palm General Supply</span><span>${(window.NAV_PAGES || []).slice(0, 2).map(([k, l]) => `<a href="${k}.html">${this.esc(this.tx(l))}</a>`).join(" · ")}</span></div></footer>`;
