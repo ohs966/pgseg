@@ -39,7 +39,7 @@
 ## Products by department
 
 ### Fasteners | المسامير والمثبتات
-URL: https://www.pgseg.com/catalog.html?d=fasteners
+URL: https://www.pgseg.com/dept-fasteners.html
 
 #### Bolts & screws | المسامير والبراغي
 - Button head socket screw | مسمار ألن رأس دائري: Low-profile heads for guards, panels and frames. https://www.pgseg.com/product-button-head-socket-screw-b03f828d.html
@@ -128,7 +128,7 @@ URL: https://www.pgseg.com/catalog.html?d=fasteners
 - Spring lock washer | وردة سوستة: Split spring washer that keeps tension on the joint. https://www.pgseg.com/product-spring-lock-washer-53297a8d.html
 
 ### Safety & PPE | السلامة ومعدات الوقاية
-URL: https://www.pgseg.com/catalog.html?d=safety
+URL: https://www.pgseg.com/dept-safety.html
 
 #### Site safety | سلامة المواقع
 - Barrier tape | شريط تحذيري: Marks off hazards and work zones. https://www.pgseg.com/product-barrier-tape-389c05c1.html
@@ -210,7 +210,7 @@ URL: https://www.pgseg.com/catalog.html?d=safety
 - First aid kit, workplace | شنطة إسعافات أولية: Wall-mountable kit stocked for offices, sites and vehicles. https://www.pgseg.com/product-first-aid-kit-workplace-bfafacdb.html
 
 ### Janitorial & Cleaning | النظافة والتنظيف
-URL: https://www.pgseg.com/catalog.html?d=cleaning
+URL: https://www.pgseg.com/dept-cleaning.html
 
 #### Equipment | معدات
 - Backpack vacuum cleaner | مكنسة ظهر: Lightweight vacuum for offices, cinemas, stairs and aircraft cabins. https://www.pgseg.com/product-backpack-vacuum-cleaner-26da6b35.html
@@ -264,7 +264,7 @@ URL: https://www.pgseg.com/catalog.html?d=cleaning
 - Wheeled waste bin | صندوق قمامة بعجل: Street, compound and factory bins. https://www.pgseg.com/product-wheeled-waste-bin-6eb65e83.html
 
 ### Logistics | خدمات التوصيل
-URL: https://www.pgseg.com/catalog.html?d=logistics
+URL: https://www.pgseg.com/dept-logistics.html
 
 #### Freight & transport | النقل والشحن
 - Crane truck (winch) hire | ونش نقل وتحميل: Loads and unloads heavy equipment on site. https://www.pgseg.com/product-crane-truck-winch-hire-afd74b58.html
@@ -282,7 +282,7 @@ URL: https://www.pgseg.com/catalog.html?d=logistics
 - Same-day courier in Greater Cairo | توصيل في نفس اليوم داخل القاهرة الكبرى: Urgent documents and small parts delivered the same day. https://www.pgseg.com/product-same-day-courier-in-greater-cairo-9b92b0e7.html
 
 ### Electrical | الكهرباء
-URL: https://www.pgseg.com/catalog.html?d=electrical
+URL: https://www.pgseg.com/dept-electrical.html
 
 #### Wiring accessories | ملحقات التمديد
 - Cable markers and labels | علامات ترقيم الكابلات: Markers to number wires and cables in panels and trays. https://www.pgseg.com/product-cable-markers-and-labels-552dcc22.html
@@ -354,7 +354,7 @@ URL: https://www.pgseg.com/catalog.html?d=electrical
 - PVC conduit pipe | ماسورة كهرباء PVC: Protects wiring in walls, ceilings and surface runs. https://www.pgseg.com/product-pvc-conduit-pipe-b1e740ba.html
 
 ### Lighting | الإضاءة
-URL: https://www.pgseg.com/catalog.html?d=lighting
+URL: https://www.pgseg.com/dept-lighting.html
 
 #### Lamps | اللمبات
 - LED bulbs | لمبات ليد: Warm, cool and daylight. https://www.pgseg.com/product-led-bulbs-b0e27f6e.html
@@ -390,7 +390,7 @@ URL: https://www.pgseg.com/catalog.html?d=lighting
 - Rechargeable work light | كشاف عمل قابل للشحن: Portable light for maintenance and sites. https://www.pgseg.com/product-rechargeable-work-light-49e997ab.html
 
 ### Tools & Equipment | العدد والأدوات
-URL: https://www.pgseg.com/catalog.html?d=tools
+URL: https://www.pgseg.com/dept-tools.html
 
 #### Ladders | سلالم
 - Extension and combination ladder | سلم امتداد ومتعدد الاستخدام: Telescopic and multi-position ladders for work at height. https://www.pgseg.com/product-extension-and-combination-ladder-d325fcf9.html
@@ -452,7 +452,7 @@ URL: https://www.pgseg.com/catalog.html?d=tools
 - Workbench, steel | بنش عمل حديد: Heavy duty bench with drawers. https://www.pgseg.com/product-workbench-steel-38287e49.html
 
 ### Abrasives | مواد الصنفرة والقطع
-URL: https://www.pgseg.com/catalog.html?d=abrasives
+URL: https://www.pgseg.com/dept-abrasives.html
 
 #### Discs | الأقراص
 - Diamond cutting disc | صاروخ ألماظ: Long-life cutting of masonry. https://www.pgseg.com/product-diamond-cutting-disc-6252e9db.html
@@ -474,7 +474,7 @@ URL: https://www.pgseg.com/catalog.html?d=abrasives
 - Sandpaper sheets | ورق صنفرة فرخ: Paper-backed sheets for wood, paint and filler. https://www.pgseg.com/product-sandpaper-sheets-5b0b8c23.html
 
 ### Adhesives, Sealants & Tape | اللواصق والسيليكون والشرائط
-URL: https://www.pgseg.com/catalog.html?d=adhesives
+URL: https://www.pgseg.com/dept-adhesives.html
 
 #### Tape | الشرائط
 - Double sided tape | شريط لاصق وجهين: Mounting tape for signs, trims and fixtures. https://www.pgseg.com/product-double-sided-tape-1ffa02ce.html
@@ -499,7 +499,7 @@ URL: https://www.pgseg.com/catalog.html?d=adhesives
 - Wood glue (PVA) | غراء خشب أبيض: For joinery and furniture making. https://www.pgseg.com/product-wood-glue-pva-08699517.html
 
 ### Material Handling & Storage | المناولة والتخزين
-URL: https://www.pgseg.com/catalog.html?d=material_handling
+URL: https://www.pgseg.com/dept-material_handling.html
 
 #### Loading bay | رصيف التحميل
 - Dock leveller and dock bumpers | رصيف تحميل ومصدات: Equipment to load trucks safely at warehouse doors. https://www.pgseg.com/product-dock-leveller-and-dock-bumpers-a521e3ff.html
@@ -541,7 +541,7 @@ URL: https://www.pgseg.com/catalog.html?d=material_handling
 - Shackle, bow | شكال (مشبك رفع): Screw pin bow shackle for rigging. https://www.pgseg.com/product-shackle-bow-4c213a37.html
 
 ### Packaging & Shipping | التعبئة والشحن
-URL: https://www.pgseg.com/catalog.html?d=packaging
+URL: https://www.pgseg.com/dept-packaging.html
 
 #### Food packaging | تغليف الأغذية
 - Aluminium food containers | علب ألومنيوم للأكل: With lids for delivery and catering. https://www.pgseg.com/product-aluminium-food-containers-71e93f13.html
@@ -590,7 +590,7 @@ URL: https://www.pgseg.com/catalog.html?d=packaging
 - Takeaway containers, microwavable | علب تيك أواي للميكروويف: Leak-resistant boxes for delivery and staff meals. https://www.pgseg.com/product-takeaway-containers-microwavable-1ecc52d0.html
 
 ### Plumbing | السباكة
-URL: https://www.pgseg.com/catalog.html?d=plumbing
+URL: https://www.pgseg.com/dept-plumbing.html
 
 #### Sanitary ware | أدوات صحية
 - Bidet sprayer (shattaf) | شطاف: Shattaf sets for washrooms, hotels and offices. https://www.pgseg.com/product-bidet-sprayer-shattaf-f20c6017.html
@@ -657,7 +657,7 @@ URL: https://www.pgseg.com/catalog.html?d=plumbing
 - Water heater, electric | سخان مياه كهرباء: For offices, staff housing and clinics. https://www.pgseg.com/product-water-heater-electric-85cd434f.html
 
 ### Lubricants & Fluids | الزيوت والسوائل
-URL: https://www.pgseg.com/catalog.html?d=lubricants
+URL: https://www.pgseg.com/dept-lubricants.html
 
 #### Oils | الزيوت
 - Coolant and antifreeze | مياه رادياتير: Ready-mix engine coolant. https://www.pgseg.com/product-coolant-and-antifreeze-4823ef84.html
@@ -685,7 +685,7 @@ URL: https://www.pgseg.com/catalog.html?d=lubricants
 - Silicone spray | بخاخ سيليكون: Dry lubricant for rubber, plastics and sliding parts. https://www.pgseg.com/product-silicone-spray-b95054d0.html
 
 ### Office & Breakroom | المكتب والاستراحة
-URL: https://www.pgseg.com/catalog.html?d=office
+URL: https://www.pgseg.com/dept-office.html
 
 #### Banking and cash | البنوك والنقدية
 - Cash counting and handling | عد وتداول النقدية: Equipment for banks, cashiers, retail and fuel stations. https://www.pgseg.com/product-cash-counting-and-handling-fd581af4.html
@@ -747,7 +747,7 @@ URL: https://www.pgseg.com/catalog.html?d=office
 - Water dispenser | مبرد مياه (ديسبنسر): For offices, sites and waiting areas. https://www.pgseg.com/product-water-dispenser-9bd82cc4.html
 
 ### Uniforms & Workwear | الزي الموحد وملابس العمل
-URL: https://www.pgseg.com/catalog.html?d=uniforms
+URL: https://www.pgseg.com/dept-uniforms.html
 
 #### Security uniforms | زي الأمن
 - Security guard uniform | زي أمن: Embroidered with your company name. https://www.pgseg.com/product-security-guard-uniform-3faa0d69.html
@@ -775,7 +775,7 @@ URL: https://www.pgseg.com/catalog.html?d=uniforms
 - Waiter apron | مريلة جرسون: Front-of-house apron with pockets. https://www.pgseg.com/product-waiter-apron-8a79610c.html
 
 ### Hotel Supplies | مستلزمات الفنادق
-URL: https://www.pgseg.com/catalog.html?d=hospitality
+URL: https://www.pgseg.com/dept-hospitality.html
 
 #### Events & exhibitions | الفعاليات والمعارض
 - Crowd control barriers | حواجز تنظيم: Steel barriers for queues and events. https://www.pgseg.com/product-crowd-control-barriers-bad6eff1.html
@@ -824,7 +824,7 @@ URL: https://www.pgseg.com/catalog.html?d=hospitality
 - Slippers, disposable | شبشب فندقي: Guest slippers with anti-slip sole. https://www.pgseg.com/product-slippers-disposable-9bde7c3f.html
 
 ### Kitchen Equipment | معدات المطابخ
-URL: https://www.pgseg.com/catalog.html?d=kitchen_equipment
+URL: https://www.pgseg.com/dept-kitchen_equipment.html
 
 #### Bar and cafe | البار والكافيه
 - Cafe and bar equipment | معدات الكافيه والبار: Equipment for cafes, lounges, pool bars and staff canteens. https://www.pgseg.com/product-cafe-and-bar-equipment-d1ed7656.html
@@ -862,7 +862,7 @@ URL: https://www.pgseg.com/catalog.html?d=kitchen_equipment
 - Kitchen exhaust hood | شفاط مطبخ تجاري: Made to measure for your cooking line. https://www.pgseg.com/product-kitchen-exhaust-hood-a39090a0.html
 
 ### Security Equipment | معدات الأمن
-URL: https://www.pgseg.com/catalog.html?d=security
+URL: https://www.pgseg.com/dept-security.html
 
 #### Communication & detection | الاتصال والكشف
 - Guard tour system | جهاز متابعة جولات الحراسة: Records patrol rounds by time and checkpoint. https://www.pgseg.com/product-guard-tour-system-09684bdb.html
@@ -885,7 +885,7 @@ URL: https://www.pgseg.com/catalog.html?d=security
 - Walk-through metal detector | بوابة كشف معادن: For hotels, events and public buildings. https://www.pgseg.com/product-walk-through-metal-detector-6300a034.html
 
 ### Construction Supplies | مستلزمات البناء
-URL: https://www.pgseg.com/catalog.html?d=construction
+URL: https://www.pgseg.com/dept-construction.html
 
 #### Formwork & scaffolding | الشدات والسقالات
 - Adjustable steel props | دعامات حديد (بلنصات): Supports slabs during casting. https://www.pgseg.com/product-adjustable-steel-props-ce587bbd.html
@@ -926,7 +926,7 @@ URL: https://www.pgseg.com/catalog.html?d=construction
 - Tarpaulin | مشمع: Waterproof cover with eyelets for materials and scaffolds. https://www.pgseg.com/product-tarpaulin-933035e2.html
 
 ### Welding | اللحام
-URL: https://www.pgseg.com/catalog.html?d=welding
+URL: https://www.pgseg.com/dept-welding.html
 
 #### Welding machines | ماكينات اللحام
 - Inverter arc welder (MMA) | ماكينة لحام انفرتر (كهرباء): Light, portable welder for steel fabrication and site repairs. https://www.pgseg.com/product-inverter-arc-welder-mma-575a30a5.html
@@ -953,7 +953,7 @@ URL: https://www.pgseg.com/catalog.html?d=welding
 - Welding gloves, TIG | جوانتي لحام تيج: Thin, sensitive gloves for TIG work. https://www.pgseg.com/product-welding-gloves-tig-edb6f9e7.html
 
 ### Cutting Tools & Metalworking | عدد القطع وتشغيل المعادن
-URL: https://www.pgseg.com/catalog.html?d=cutting_tools
+URL: https://www.pgseg.com/dept-cutting_tools.html
 
 #### Drilling | الثقب
 - Annular cutter | بنطة مغناطيسية (أنيولار): For magnetic drills on steel structures. https://www.pgseg.com/product-annular-cutter-188a3839.html
@@ -979,7 +979,7 @@ URL: https://www.pgseg.com/catalog.html?d=cutting_tools
 - Micrometer | ميكرومتر: Precision outside measurement. https://www.pgseg.com/product-micrometer-74490aeb.html
 
 ### Hydraulics | الهيدروليك
-URL: https://www.pgseg.com/catalog.html?d=hydraulics
+URL: https://www.pgseg.com/dept-hydraulics.html
 
 #### Hoses & fittings | الخراطيم والوصلات
 - Hose crimping service | خدمة كبس خراطيم: Hoses made to length with fittings while you wait. https://www.pgseg.com/product-hose-crimping-service-f965ebba.html
@@ -1001,7 +1001,7 @@ URL: https://www.pgseg.com/catalog.html?d=hydraulics
 - Pressure gauge, glycerine filled | مانومتر جلسرين: Damped needle for vibrating systems. https://www.pgseg.com/product-pressure-gauge-glycerine-filled-fd5197e2.html
 
 ### Pneumatics | الهواء المضغوط
-URL: https://www.pgseg.com/catalog.html?d=pneumatics
+URL: https://www.pgseg.com/dept-pneumatics.html
 
 #### Compressed air | الهواء المضغوط
 - Filter regulator lubricator (FRL) | وحدة معالجة هواء (فلتر منظم مزيت): Clean, dry, regulated air for tools and valves. https://www.pgseg.com/product-filter-regulator-lubricator-frl-97210f88.html
@@ -1025,7 +1025,7 @@ URL: https://www.pgseg.com/catalog.html?d=pneumatics
 - Tyre inflator with gauge | مسدس نفخ كاوتش بعداد: For tyre shops and fleet workshops. https://www.pgseg.com/product-tyre-inflator-with-gauge-da96b21f.html
 
 ### HVAC & Refrigeration | التكييف والتبريد
-URL: https://www.pgseg.com/catalog.html?d=hvac
+URL: https://www.pgseg.com/dept-hvac.html
 
 #### AC accessories | ملحقات التكييف
 - AC outdoor unit bracket | حامل وحدة تكييف خارجية: Brackets and stands for split AC outdoor units. https://www.pgseg.com/product-ac-outdoor-unit-bracket-58fb1075.html
@@ -1051,7 +1051,7 @@ URL: https://www.pgseg.com/catalog.html?d=hvac
 - Split air conditioner | تكييف سبليت: Offices, shops and staff housing. https://www.pgseg.com/product-split-air-conditioner-11fa4911.html
 
 ### Pumps | الطلمبات
-URL: https://www.pgseg.com/catalog.html?d=pumps
+URL: https://www.pgseg.com/dept-pumps.html
 
 #### Water pumps | طلمبات المياه
 - Booster pump set | طلمبة رفع ضغط (بوستر): Constant pressure for buildings and hotels. https://www.pgseg.com/product-booster-pump-set-6e0e52ce.html
@@ -1072,7 +1072,7 @@ URL: https://www.pgseg.com/catalog.html?d=pumps
 - Submersible drainage pump | طلمبة غاطسة للصرف (نزح): Removes flood and groundwater fast. https://www.pgseg.com/product-submersible-drainage-pump-4f306b5d.html
 
 ### Motors & Drives | الموتورات والمحركات
-URL: https://www.pgseg.com/catalog.html?d=motors
+URL: https://www.pgseg.com/dept-motors.html
 
 #### Motors | الموتورات
 - Geared motor | موتور بجيربوكس: Compact drive for conveyors and doors. https://www.pgseg.com/product-geared-motor-5b3dd4fe.html
@@ -1091,7 +1091,7 @@ URL: https://www.pgseg.com/catalog.html?d=motors
 - Variable frequency drive (inverter) | انفرتر (مغير سرعة): Soft start and speed control that saves energy. https://www.pgseg.com/product-variable-frequency-drive-inverter-1a6e67e0.html
 
 ### Power Transmission | نقل الحركة
-URL: https://www.pgseg.com/catalog.html?d=power_transmission
+URL: https://www.pgseg.com/dept-power_transmission.html
 
 #### Pulleys & couplings | البكر والوصلات
 - Flexible couplings | كوبلنجات مرنة: Shaft couplings for motors, pumps and gearboxes. https://www.pgseg.com/product-flexible-couplings-ebc4a74d.html
@@ -1121,7 +1121,7 @@ URL: https://www.pgseg.com/catalog.html?d=power_transmission
 - V-belt | سير مروحة (V): Wrapped belts for drives and compressors. https://www.pgseg.com/product-v-belt-7468f612.html
 
 ### Electronics & Batteries | الإلكترونيات والبطاريات
-URL: https://www.pgseg.com/catalog.html?d=electronics
+URL: https://www.pgseg.com/dept-electronics.html
 
 #### Cables | كابلات
 - AV and computer cables | كابلات صوت وصورة وكمبيوتر: Display, data and audio leads for meeting rooms and desks. https://www.pgseg.com/product-av-and-computer-cables-aafd5e74.html
@@ -1157,7 +1157,7 @@ URL: https://www.pgseg.com/catalog.html?d=electronics
 - Voltage stabiliser | منظم جهد: Protects equipment from low and high voltage. https://www.pgseg.com/product-voltage-stabiliser-6d57dcc0.html
 
 ### Fleet & Automotive | السيارات والأساطيل
-URL: https://www.pgseg.com/catalog.html?d=automotive
+URL: https://www.pgseg.com/dept-automotive.html
 
 #### Workshop | الورشة
 - Battery charger and tester | شاحن وفاحص بطاريات: Chargers and testers for fleet and equipment batteries. https://www.pgseg.com/product-battery-charger-and-tester-d75cb1ec.html
@@ -1184,7 +1184,7 @@ URL: https://www.pgseg.com/catalog.html?d=automotive
 - Vehicle diagnostic scanner | جهاز فحص أعطال السيارات: Reads and clears engine fault codes. https://www.pgseg.com/product-vehicle-diagnostic-scanner-94f1d38f.html
 
 ### Hardware & Building Supplies | الخردوات ومستلزمات المباني
-URL: https://www.pgseg.com/catalog.html?d=hardware
+URL: https://www.pgseg.com/dept-hardware.html
 
 #### Fencing | أسوار
 - Barbed and razor wire | سلك شائك وكونسرتينا: Perimeter security wire for walls and fences. https://www.pgseg.com/product-barbed-and-razor-wire-e286d0ab.html
@@ -1221,7 +1221,7 @@ URL: https://www.pgseg.com/catalog.html?d=hardware
 - Wall putty and skim coat | معجون حوائط: Smooth base for painting. https://www.pgseg.com/product-wall-putty-and-skim-coat-b7a09188.html
 
 ### Paint & Painting Supplies | الدهانات ومستلزماتها
-URL: https://www.pgseg.com/catalog.html?d=paint
+URL: https://www.pgseg.com/dept-paint.html
 
 #### Paint & coatings | الدهانات
 - Alkyd enamel paint | دهان زيتي (لاكيه): Hard, glossy finish for doors, railings and machines. https://www.pgseg.com/product-alkyd-enamel-paint-5d7a8347.html
@@ -1240,7 +1240,7 @@ URL: https://www.pgseg.com/catalog.html?d=paint
 - Paint roller set | طقم رولة دهان: Microfibre sleeve for smooth walls. https://www.pgseg.com/product-paint-roller-set-57c2cb48.html
 
 ### Sealing | الجوانات والحشو
-URL: https://www.pgseg.com/catalog.html?d=sealing
+URL: https://www.pgseg.com/dept-sealing.html
 
 #### Seals | الجوانات
 - Hydraulic seal kit | طقم جوانات هيدروليك: Rod, piston and wiper seals. https://www.pgseg.com/product-hydraulic-seal-kit-5934dd59.html
@@ -1258,7 +1258,7 @@ URL: https://www.pgseg.com/catalog.html?d=sealing
 - Spiral wound gasket | جوان سبيرال: For steam, oil and high-pressure flanges. https://www.pgseg.com/product-spiral-wound-gasket-0ea59fbc.html
 
 ### Test & Measurement | أجهزة القياس والاختبار
-URL: https://www.pgseg.com/catalog.html?d=test_measurement
+URL: https://www.pgseg.com/dept-test_measurement.html
 
 #### Electrical test | اختبار كهربائي
 - Clamp meter | أفوميتر كلامب: Measures current without breaking the circuit. https://www.pgseg.com/product-clamp-meter-787217fa.html
@@ -1283,7 +1283,7 @@ URL: https://www.pgseg.com/catalog.html?d=test_measurement
 - Vibration meter | جهاز قياس اهتزاز: Condition monitoring for motors and pumps. https://www.pgseg.com/product-vibration-meter-714d76cf.html
 
 ### Raw Materials | الخامات
-URL: https://www.pgseg.com/catalog.html?d=raw_materials
+URL: https://www.pgseg.com/dept-raw_materials.html
 
 #### Wood & boards | الأخشاب والألواح
 - MDF board | لوح MDF: Furniture and interior fit-out. https://www.pgseg.com/product-mdf-board-750de396.html
@@ -1308,7 +1308,7 @@ URL: https://www.pgseg.com/catalog.html?d=raw_materials
 - Polycarbonate sheet | لوح بولي كربونيت: Impact-resistant roofing and machine guards. https://www.pgseg.com/product-polycarbonate-sheet-8d852158.html
 
 ### Outdoor & Landscaping | الحدائق والمساحات الخارجية
-URL: https://www.pgseg.com/catalog.html?d=outdoor
+URL: https://www.pgseg.com/dept-outdoor.html
 
 #### Agriculture | الزراعة
 - Agricultural crates | صناديق حصاد بلاستيك: Ventilated harvest crates. https://www.pgseg.com/product-agricultural-crates-cb3ab2b0.html
@@ -1348,7 +1348,7 @@ URL: https://www.pgseg.com/catalog.html?d=outdoor
 - PE irrigation pipe | خرطوم ري PE: Main and sub-main lines for farms and landscapes. https://www.pgseg.com/product-pe-irrigation-pipe-23450957.html
 
 ### Machinery & Generators | الماكينات والمولدات
-URL: https://www.pgseg.com/catalog.html?d=machinery
+URL: https://www.pgseg.com/dept-machinery.html
 
 #### Power generation | توليد الكهرباء
 - Automatic transfer switch (ATS) | لوحة تحويل أوتوماتيك ATS: Switches load to generator on power loss. https://www.pgseg.com/product-automatic-transfer-switch-ats-f6d2b3d5.html
@@ -1369,7 +1369,7 @@ URL: https://www.pgseg.com/catalog.html?d=machinery
 - Sheet metal bending machine | ماكينة ثني صاج: Manual and hydraulic folders. https://www.pgseg.com/product-sheet-metal-bending-machine-2eddb3c0.html
 
 ### Oil & Gas | البترول والغاز
-URL: https://www.pgseg.com/catalog.html?d=oil_gas
+URL: https://www.pgseg.com/dept-oil_gas.html
 
 #### Spill & environment | الانسكابات والبيئة
 - Absorbent pads and booms | مناديل وحواجز امتصاص: For bunds, workshops and marine use. https://www.pgseg.com/product-absorbent-pads-and-booms-40bf6ed9.html
@@ -1406,7 +1406,7 @@ URL: https://www.pgseg.com/catalog.html?d=oil_gas
 - Wind sock | كم رياح: Shows wind direction for safe muster. https://www.pgseg.com/product-wind-sock-51eff389.html
 
 ### Pharma & Labs | الأدوية والمعامل
-URL: https://www.pgseg.com/catalog.html?d=pharma
+URL: https://www.pgseg.com/dept-pharma.html
 
 #### Laboratory | المعامل
 - Analytical balance | ميزان حساس: With draft shield and calibration certificate. https://www.pgseg.com/product-analytical-balance-01a24b39.html
@@ -1435,7 +1435,7 @@ URL: https://www.pgseg.com/catalog.html?d=pharma
 - Stainless steel cleanroom furniture | أثاث ستانلس للغرف النظيفة: Tables, benches, trolleys and pass-throughs. https://www.pgseg.com/product-stainless-steel-cleanroom-furniture-771c3681.html
 
 ### Schools & Universities | المدارس والجامعات
-URL: https://www.pgseg.com/catalog.html?d=education
+URL: https://www.pgseg.com/dept-education.html
 
 #### Science labs | معامل العلوم
 - Anatomical models | مجسمات تشريحية: Teaching models for biology. https://www.pgseg.com/product-anatomical-models-494c0c89.html
@@ -1469,7 +1469,7 @@ URL: https://www.pgseg.com/catalog.html?d=education
 - Sports equipment set | أدوات رياضية: PE kit for schools. https://www.pgseg.com/product-sports-equipment-set-4bea5d33.html
 
 ### Marine & Port | البحري والموانئ
-URL: https://www.pgseg.com/catalog.html?d=marine
+URL: https://www.pgseg.com/dept-marine.html
 
 #### Marine safety | السلامة البحرية
 - Life jacket, SOLAS | سترة نجاة SOLAS: Approved jackets with light and whistle. https://www.pgseg.com/product-life-jacket-solas-a3a7b09f.html
@@ -1486,7 +1486,7 @@ URL: https://www.pgseg.com/catalog.html?d=marine
 - Steel wire rope | سلك صلب (وير): Galvanised or bright wire rope for lifting and mooring. https://www.pgseg.com/product-steel-wire-rope-84b25d75.html
 
 ### Industrial Chemicals | الكيماويات الصناعية
-URL: https://www.pgseg.com/catalog.html?d=chemicals
+URL: https://www.pgseg.com/dept-chemicals.html
 
 #### Water treatment | معالجة المياه
 - Aluminium sulphate (alum) | كبريتات الألومنيوم (شبة): Coagulant for water clarification. https://www.pgseg.com/product-aluminium-sulphate-alum-96fc3e47.html
@@ -1509,7 +1509,7 @@ URL: https://www.pgseg.com/catalog.html?d=chemicals
 - Chemical storage cabinet | دولاب تخزين كيماويات: Steel cabinets with spill sump. https://www.pgseg.com/product-chemical-storage-cabinet-0e3a67ff.html
 
 ### Telecom & Fiber | الاتصالات والألياف
-URL: https://www.pgseg.com/catalog.html?d=telecom
+URL: https://www.pgseg.com/dept-telecom.html
 
 #### Fiber optics | الألياف الضوئية
 - Fiber optic cable | كابل ألياف ضوئية: For campus and building backbones. https://www.pgseg.com/product-fiber-optic-cable-ed446583.html
@@ -1522,7 +1522,7 @@ URL: https://www.pgseg.com/catalog.html?d=telecom
 - Telecom poles and towers accessories | اكسسوارات أعمدة وأبراج اتصالات: For rooftop and site installations. https://www.pgseg.com/product-telecom-poles-and-towers-accessories-662de64b.html
 
 ### Furniture & FF&E | الأثاث والتجهيزات
-URL: https://www.pgseg.com/catalog.html?d=furniture
+URL: https://www.pgseg.com/dept-furniture.html
 
 #### Restaurant furniture | أثاث المطاعم
 - Bar stools | كراسي بار: For cafés and counters. https://www.pgseg.com/product-bar-stools-8ad86a72.html
@@ -1540,7 +1540,7 @@ URL: https://www.pgseg.com/catalog.html?d=furniture
 - Workstation clusters | وحدات عمل مكتبية (كلستر): Open-plan desks with screens and cable management. https://www.pgseg.com/product-workstation-clusters-ef28e972.html
 
 ### Appliances | الأجهزة المنزلية
-URL: https://www.pgseg.com/catalog.html?d=appliances
+URL: https://www.pgseg.com/dept-appliances.html
 
 #### Large appliances | أجهزة كبيرة
 - Cooker, domestic | بوتاجاز منزلي: Gas cookers with oven. https://www.pgseg.com/product-cooker-domestic-48ab841d.html
@@ -1558,7 +1558,7 @@ URL: https://www.pgseg.com/catalog.html?d=appliances
 - Steam iron and ironing board | مكواة بخار وترابيزة كي: Ironing equipment for hotels, uniforms and laundries. https://www.pgseg.com/product-steam-iron-and-ironing-board-a0c12e4e.html
 
 ### Camps & Staff Housing | المعسكرات وسكن العاملين
-URL: https://www.pgseg.com/catalog.html?d=camp
+URL: https://www.pgseg.com/dept-camp.html
 
 #### Accommodation | السكن
 - Blankets and bedding sets | بطاطين وأطقم مفروشات: Bulk bedding for staff housing. https://www.pgseg.com/product-blankets-and-bedding-sets-5cf8133e.html
@@ -1572,7 +1572,7 @@ URL: https://www.pgseg.com/catalog.html?d=camp
 - Water tanker delivery | توريد مياه بالتانك: Potable or construction water to site. https://www.pgseg.com/product-water-tanker-delivery-2f9c14e5.html
 
 ### Corporate Gifts & Printing | هدايا الشركات والطباعة
-URL: https://www.pgseg.com/catalog.html?d=promo
+URL: https://www.pgseg.com/dept-promo.html
 
 #### Corporate gifts | هدايا الشركات
 - Branded USB drives and power banks | فلاشات وباور بانك بالشعار: Tech gifts with logo. https://www.pgseg.com/product-branded-usb-drives-and-power-banks-7e012445.html
@@ -1586,7 +1586,7 @@ URL: https://www.pgseg.com/catalog.html?d=promo
 - ID cards and lanyards | كروت هوية وشرائط تعليق: Staff and event badges. https://www.pgseg.com/product-id-cards-and-lanyards-2eb68792.html
 
 ### Retail & Store Fit-out | تجهيز المحلات
-URL: https://www.pgseg.com/catalog.html?d=retail
+URL: https://www.pgseg.com/dept-retail.html
 
 #### Store equipment | تجهيزات المحلات
 - Anti-theft (EAS) gates and tags | بوابات وتاجات ضد السرقة: Store security systems. https://www.pgseg.com/product-anti-theft-eas-gates-and-tags-7d692e7e.html
@@ -1598,7 +1598,7 @@ URL: https://www.pgseg.com/catalog.html?d=retail
 - Supermarket shelving (gondola) | أرفف سوبر ماركت (جندولة): Wall and island gondolas. https://www.pgseg.com/product-supermarket-shelving-gondola-2ef4e331.html
 
 ### Glass, Aluminium & Doors | الزجاج والألومنيوم والأبواب
-URL: https://www.pgseg.com/catalog.html?d=glazing
+URL: https://www.pgseg.com/dept-glazing.html
 
 #### Aluminium & glass | الألومنيوم والزجاج
 - Aluminium windows and doors | شبابيك وأبواب ألومنيوم: Fabricated and installed. https://www.pgseg.com/product-aluminium-windows-and-doors-cee655e6.html
@@ -1613,7 +1613,7 @@ URL: https://www.pgseg.com/catalog.html?d=glazing
 - Wooden internal doors | أبواب خشب داخلية: Doors with frames and ironmongery. https://www.pgseg.com/product-wooden-internal-doors-23c94d56.html
 
 ### Roads, Traffic & Municipal | الطرق والمرور والبلديات
-URL: https://www.pgseg.com/catalog.html?d=roads_municipal
+URL: https://www.pgseg.com/dept-roads_municipal.html
 
 #### Flags and civic | الأعلام والمرافق العامة
 - Ballot boxes and election supplies | صناديق اقتراع ومستلزمات انتخابات: Supplies for elections at unions, clubs, companies and public bodies. https://www.pgseg.com/product-ballot-boxes-and-election-supplies-0e62fbe1.html
@@ -1642,7 +1642,7 @@ URL: https://www.pgseg.com/catalog.html?d=roads_municipal
 - Traffic sign, reflective | لافتة مرورية عاكسة: Regulatory, warning and direction signs for roads, compounds and car parks. https://www.pgseg.com/product-traffic-sign-reflective-18edb95e.html
 
 ### Agriculture & Veterinary | الزراعة والبيطرة
-URL: https://www.pgseg.com/catalog.html?d=agriculture
+URL: https://www.pgseg.com/dept-agriculture.html
 
 #### Animal feed | الأعلاف
 - Animal feed | أعلاف حيوانية: Compound feeds for poultry, livestock and fish farms. https://www.pgseg.com/product-animal-feed-8f2d71b1.html
@@ -1668,7 +1668,7 @@ URL: https://www.pgseg.com/catalog.html?d=agriculture
 - Veterinary supplies | مستلزمات بيطرية: Hygiene, handling and supportive supplies for farms. https://www.pgseg.com/product-veterinary-supplies-1dfb8d85.html
 
 ### Sports & Recreation | الرياضة والترفيه
-URL: https://www.pgseg.com/catalog.html?d=sports
+URL: https://www.pgseg.com/dept-sports.html
 
 #### Gym equipment | أجهزة رياضية
 - Commercial gym machines | أجهزة جيم تجارية: Gym equipment for hotels, compounds, offices and clubs. https://www.pgseg.com/product-commercial-gym-machines-c0c8055d.html
@@ -1687,7 +1687,7 @@ URL: https://www.pgseg.com/catalog.html?d=sports
 - Swimming pool equipment | معدات حمامات السباحة: Filtration, pumps, lights and cleaning gear for pools. https://www.pgseg.com/product-swimming-pool-equipment-65246ebf.html
 
 ### Flooring, Ceilings & Insulation | الأرضيات والأسقف والعزل
-URL: https://www.pgseg.com/catalog.html?d=building_finishes
+URL: https://www.pgseg.com/dept-building_finishes.html
 
 #### Insulation | عزل
 - Acoustic panels | ألواح عزل صوتي: Sound absorbing panels for meeting rooms, call centres and halls. https://www.pgseg.com/product-acoustic-panels-222f6e0a.html
@@ -1709,7 +1709,7 @@ URL: https://www.pgseg.com/catalog.html?d=building_finishes
 - Suspended ceiling tiles and grid | أسقف معلقة وشبكتها: Ceiling systems for offices, schools, hospitals and retail. https://www.pgseg.com/product-suspended-ceiling-tiles-and-grid-eb74e03c.html
 
 ### F&B meals | الوجبات والمشروبات
-URL: https://www.pgseg.com/catalog.html?d=fnb_meals
+URL: https://www.pgseg.com/dept-fnb_meals.html
 
 #### Staff catering | إعاشة العاملين
 - Coffee break package | باكدج كوفي بريك: For meetings, trainings and conferences. https://www.pgseg.com/product-coffee-break-package-8d473c9d.html
@@ -1731,7 +1731,7 @@ URL: https://www.pgseg.com/catalog.html?d=fnb_meals
 - Water dispenser and 19 L gallons | كولدير مياه وجراكن 19 لتر: Dispensers with refill gallon service. https://www.pgseg.com/product-water-dispenser-and-19-l-gallons-3b689fb5.html
 
 ### Housekeeping and buffet | التدبير الفندقي والبوفيه
-URL: https://www.pgseg.com/catalog.html?d=housekeeping_buffet
+URL: https://www.pgseg.com/dept-housekeeping_buffet.html
 
 #### Laundry | المغسلة
 - Flatwork ironer | مكواة رول (كالندر): Irons sheets and table linen. https://www.pgseg.com/product-flatwork-ironer-445486d6.html
@@ -1769,7 +1769,7 @@ URL: https://www.pgseg.com/catalog.html?d=housekeeping_buffet
 - Wall-mounted hair dryer | سشوار حائط: Safe, fixed dryer for guest bathrooms. https://www.pgseg.com/product-wall-mounted-hair-dryer-d9a29c5d.html
 
 ### Fashion textiles | منسوجات الأزياء
-URL: https://www.pgseg.com/catalog.html?d=fashion_textiles
+URL: https://www.pgseg.com/dept-fashion_textiles.html
 
 #### Fabrics | الأقمشة
 - Cotton poplin | قماش بوبلين قطن: Crisp shirting fabric for shirts, scrubs and linings. https://www.pgseg.com/product-cotton-poplin-c478d89e.html
@@ -1797,7 +1797,7 @@ URL: https://www.pgseg.com/catalog.html?d=fashion_textiles
 - Cotton tote bag | شنطة قماش قطن: Reusable bags for retail, events and conferences. https://www.pgseg.com/product-cotton-tote-bag-62641c5d.html
 
 ### Medical & Lab Consumables | المستلزمات الطبية والمعملية
-URL: https://www.pgseg.com/catalog.html?d=medical
+URL: https://www.pgseg.com/dept-medical.html
 
 #### Hospital furniture | أثاث المستشفيات
 - Hospital bed | سرير مستشفى: Beds for wards, ICUs, clinics and home care. https://www.pgseg.com/product-hospital-bed-78f13bfd.html
@@ -1836,7 +1836,7 @@ URL: https://www.pgseg.com/catalog.html?d=medical
 - pH meter | جهاز قياس الحموضة: For water treatment, food and chemical labs. https://www.pgseg.com/product-ph-meter-0bd9b206.html
 
 ### Solar & Energy | الطاقة الشمسية والطاقة
-URL: https://www.pgseg.com/catalog.html?d=solar
+URL: https://www.pgseg.com/dept-solar.html
 
 #### Solar power | الطاقة الشمسية
 - Hybrid solar inverter | انفرتر شمسي هجين: Runs on solar, grid and batteries together. https://www.pgseg.com/product-hybrid-solar-inverter-c317f9fb.html
