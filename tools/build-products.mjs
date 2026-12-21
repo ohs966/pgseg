@@ -54,6 +54,7 @@ for (const o of opts) {
 
 // ---------- helpers (slug must match Site.purl in site.js) ----------
 const slug = (p) => (String(p.name_en || "item").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60).replace(/-+$/, "") || "item") + "-" + p.id.slice(0, 8);
+const dfile = (code, l) => "dept-" + code + (l === "ar" ? "-ar" : "") + ".html";
 const file = (p, l) => "product-" + slug(p) + (l === "ar" ? "-ar" : "") + ".html";
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const UNIT_AR = { box: "علبة", piece: "قطعة", pair: "زوج", set: "طقم", pack: "عبوة", roll: "رول", can: "جركن", carton: "كرتونة", bundle: "ربطة", metre: "متر", meter: "متر", m: "متر", kg: "كجم", sqm: "م²", m2: "م²", m3: "م³", ton: "طن", drum: "برميل", bag: "شيكارة", sheet: "لوح", coil: "لفة", spool: "بكرة", length: "عود", pallet: "بالتة", dozen: "دستة", kit: "طقم", pail: "جردل", cylinder: "أسطوانة", liter: "لتر", litre: "لتر", meal: "وجبة", trip: "نقلة", day: "يوم", service: "خدمة", visit: "زيارة", shipment: "شحنة", order: "طلب", person: "فرد", seat: "مقعد", bay: "وحدة", core: "شعرة" };
@@ -99,7 +100,7 @@ function page(p, l) {
   const optsTxt = attrs.length ? attrs.map((a) => (ar ? a.ar : a.en)).join(ar ? " و" : ", ") : "";
   const ld = [
     { "@context": "https://schema.org", "@type": "ItemPage", name: ar ? p.name_ar || p.name_en : p.name_en, alternateName: ar ? p.name_en : p.name_ar, description: meta, inLanguage: ar ? "ar-EG" : "en", url, identifier: sku, about: { "@type": "Thing", name: `${p.sector_en} > ${p.category_en}` }, ...(img ? { primaryImageOfPage: { "@type": "ImageObject", url: img } } : {}), publisher: { "@id": "https://www.pgseg.com/#org" } },
-    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[t.home, SITE + (ar ? "index-ar.html" : "")], [t.all, SITE + catHref], [depName, SITE + catHref + "?d=" + p.sector_code], [cat, SITE + catHref + "?d=" + p.sector_code + "&c=" + p.category_id], [name, url]].map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: u })) },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[t.home, SITE + (ar ? "index-ar.html" : "")], [t.all, SITE + catHref], [depName, SITE + dfile(p.sector_code, l)], [cat, SITE + catHref + "?d=" + p.sector_code + "&c=" + p.category_id], [name, url]].map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: u })) },
   ];
   const about = ar
     ? `<h2>توريد ${esc(name)} في مصر</h2><p>توفر بالم للتوريدات العامة (PGS) ${esc(name)} ضمن مجموعة ${esc(cat)} في قسم ${esc(depName)}. نورد للشركات والمصانع والفنادق والمستشفيات والمدارس والمقاولين في القاهرة والجيزة والإسكندرية وكل محافظات مصر.</p><p>أرسل لنا الكمية${optsTxt ? " و" + esc(optsTxt) + " المطلوبة" : ""} ومدينة التوصيل، وسنرسل لك عرض سعر مكتوب. الحد الأدنى للطلب ${esc(moqTxt)}، لأن بالم تورد للشركات بالجملة فقط. يمكنك جمع هذا الصنف مع أصناف أخرى في عرض سعر واحد.</p>
@@ -111,7 +112,7 @@ function page(p, l) {
 <h3>Do you deliver ${esc(name)} outside Cairo?</h3><p>Yes. PGS delivers to all governorates of Egypt; cost and timing are shown on your quotation.</p>
 <h3>How do I get a price for ${esc(name)}?</h3><p>Add it to your quote list or send it to us on WhatsApp with the quantity and options. Prices depend on quantity, options and delivery.</p>`;
   const relHtml = related.length ? `<h2>${ar ? "المزيد من " + esc(cat) : "More " + esc(cat)}</h2><ul class="plinks">${related.map((r) => `<li><a href="${file(r, l)}">${esc(pk(r, "name", l))}</a></li>`).join("")}</ul>` : "";
-  const crumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="${ar ? "index-ar.html" : "index.html"}">${t.home}</a><span aria-hidden="true">›</span><a href="${catHref}">${t.all}</a><span aria-hidden="true">›</span><a href="${catHref}?d=${p.sector_code}">${esc(depName)}</a><span aria-hidden="true">›</span><a href="${catHref}?d=${p.sector_code}&amp;c=${p.category_id}">${esc(cat)}</a><span aria-hidden="true">›</span><span>${esc(name)}</span></nav>`;
+  const crumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="${ar ? "index-ar.html" : "index.html"}">${t.home}</a><span aria-hidden="true">›</span><a href="${catHref}">${t.all}</a><span aria-hidden="true">›</span><a href="${dfile(p.sector_code, l)}">${esc(depName)}</a><span aria-hidden="true">›</span><a href="${catHref}?d=${p.sector_code}&amp;c=${p.category_id}">${esc(cat)}</a><span aria-hidden="true">›</span><span>${esc(name)}</span></nav>`;
   const body = `${crumbs}<div class="prod"><div class="prod-media">${img ? `<img src="${esc(img)}" alt="${esc(name)}" />` : ""}</div><div class="prod-info"><div class="pc-cat">${esc(cat)}</div><h1>${esc(name)}</h1><p class="muted small">${t.sku}: ${sku} · ${t.unit}: ${esc(unit)}</p>${OOS(p) ? `<div class="oos-badge"><div><b>${ar ? "غير متوفر حاليا لحين إشعار آخر" : "Out of stock until further notice"}</b></div></div>` : ""}<div class="moq-badge"><div><b>${ar ? "الحد الأدنى للطلب: " : "Minimum order: "}${esc(moqTxt)}</b><small>${ar ? "بالم مورد جملة للشركات، والطلبات الأقل من الحد الأدنى مش بتتقبل." : "PGS is a bulk supplier to businesses. Requests below the minimum are not accepted."}</small></div></div><p class="desc">${esc(desc0)}</p><div class="buy"><a class="btn big" href="${ar ? "quote-ar.html" : "quote.html"}">${t.req}</a></div></div></div>${specRows.length ? `<section class="specs"><h2>${t.specs}</h2><table>${specRows.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("")}</table></section>` : ""}`;
   const og = `<meta property="og:type" content="product" />
 <meta property="og:site_name" content="Palm General Supply" />
@@ -162,14 +163,95 @@ for (const p of rows) for (const l of ["en", "ar"]) {
 }
 let removed = 0;
 for (const f of Object.keys(old.pages)) if (!pages[f] && fs.existsSync(path.join(ROOT, f))) { fs.unlinkSync(path.join(ROOT, f)); removed++; }
+
+// ---------- department pages (static, crawlable; the catalogue script still runs on top) ----------
+// dept-<code>.html / dept-<code>-ar.html, built from catalog.html, replace catalog.html?d=<code> in the sitemap.
+const DT = {
+  en: { home: "Home", all: "All products", cats: "Categories", items: "products", lead: (n, d) => `${n} ${d} supplies for businesses in Egypt, with minimum order quantities and delivery to every governorate. Pick items, build a quote list and Palm General Supply sends a quotation.`, title: (d) => `${d} supplies in Egypt`, brand: " | Palm General Supply", short: " | PGS", all_deps: "All departments" },
+  ar: { home: "الرئيسية", all: "كل المنتجات", cats: "الفئات", items: "منتج", lead: (n, d) => `${n} منتج في قسم ${d} للشركات في مصر، بحد أدنى للطلب وتوصيل لكل المحافظات. اختر الأصناف وكوّن قائمة عرض السعر وبالم للتوريدات العامة ترسل لك عرض السعر.`, title: (d) => `توريدات ${d} في مصر`, brand: " | بالم للتوريدات العامة", short: " | بالم", all_deps: "كل الأقسام" },
+};
+const fitTitle = (t, l) => ((t + DT[l].brand).length <= 60 ? t + DT[l].brand : t + DT[l].short);
+const byDep = {};
+for (const r of rows) (byDep[r.sector_code] ??= []).push(r);
+const depList = deps.filter((d) => (byDep[d.code] || []).length);
+const deptPages = {};
+for (const l of ["en", "ar"]) {
+  const ar = l === "ar", t = DT[l];
+  const ctpl = rd(ar ? "catalog-ar.html" : "catalog.html");
+  const catHref = ar ? "catalog-ar.html" : "catalog.html", home = ar ? "index-ar.html" : "index.html";
+  for (const d of depList) {
+    const list = byDep[d.code], name = pk(d, "name", l), f = dfile(d.code, l);
+    const en = SITE + dfile(d.code, "en"), arU = SITE + dfile(d.code, "ar"), url = ar ? arU : en;
+    const blurb = pk(d, "blurb", l) || t.lead(list.length.toLocaleString(ar ? "ar-EG" : "en-US"), name);
+    const title = fitTitle(t.title(name), l), meta = clip(blurb, 158);
+    const cats = []; const seen = {};
+    for (const p of list) { if (!seen[p.category_id]) { seen[p.category_id] = { id: p.category_id, name: pk(p, "category", l), items: [] }; cats.push(seen[p.category_id]); } seen[p.category_id].items.push(p); }
+    const img = ph.dep[d.code] || SITE + "img/og-pgs-v2.jpg";
+    const ld = [
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[t.home, SITE + (ar ? "index-ar.html" : "")], [t.all, SITE + catHref], [name, url]].map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: u })) },
+      { "@context": "https://schema.org", "@type": "CollectionPage", name: t.title(name), description: meta, url, inLanguage: ar ? "ar-EG" : "en", isPartOf: { "@type": "WebSite", "@id": SITE + "#website", url: SITE }, publisher: { "@type": "Organization", "@id": SITE + "#org", name: "Palm General Supply" },
+        mainEntity: { "@type": "ItemList", numberOfItems: list.length, itemListElement: list.map((p, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + file(p, l), name: pk(p, "name", l) })) } },
+    ];
+    const seo = `<!--seo-->
+<link rel="canonical" href="${url}" />
+<link rel="alternate" hreflang="en" href="${en}" />
+<link rel="alternate" hreflang="ar" href="${arU}" />
+<link rel="alternate" hreflang="x-default" href="${en}" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="${ar ? "بالم للتوريدات العامة" : "Palm General Supply"}" />
+<meta property="og:title" content="${esc(title)}" />
+<meta property="og:description" content="${esc(meta)}" />
+<meta property="og:url" content="${url}" />
+<meta property="og:image" content="${esc(img)}" />
+<meta property="og:locale" content="${ar ? "ar_EG" : "en_US"}" />
+<meta property="og:locale:alternate" content="${ar ? "en_US" : "ar_EG"}" />
+<meta name="twitter:card" content="summary_large_image" />
+${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x).replace(/</g, "\\u003c")}</script>`).join("\n")}
+<!--/seo-->`;
+    const crumbs = `<nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">${t.home}</a><span aria-hidden="true">›</span><a href="${catHref}">${t.all}</a><span aria-hidden="true">›</span><span>${esc(name)}</span></nav>`;
+    const sub = `<div class="subtiles">${cats.map((c) => `<a class="stile" href="${catHref}?d=${d.code}&amp;c=${c.id}"><span>${esc(c.name)}</span></a>`).join("")}</div>`;
+    const grid = cats.map((c) => `<h2>${esc(c.name)}</h2><ul class="plinks">${c.items.map((p) => `<li><a href="${file(p, l)}">${esc(pk(p, "name", l))}</a></li>`).join("")}</ul>`).join("");
+    const others = `<h2>${t.all_deps}</h2><ul class="plinks">${depList.filter((x) => x.code !== d.code).map((x) => `<li><a href="${dfile(x.code, l)}">${esc(pk(x, "name", l))}</a></li>`).join("")}</ul>`;
+    let html = ctpl
+      .replace(/<!--seo-->[\s\S]*?<!--\/seo-->/, seo)
+      .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`)
+      .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(meta)}" />`)
+      .replace(/data-alt-(ar|en)="[^"]*"/, `data-alt-${ar ? "en" : "ar"}="${dfile(d.code, ar ? "en" : "ar")}"`)
+      .replace(/(<script src="site\.js[^"]*"><\/script>)/, `<script>window.PGS_DEPT = "${d.code}";</script>\n$1`)
+      .replace(/<\/head>/, `<style>ul.plinks{list-style:none;padding:0;columns:3;column-gap:2em}ul.plinks li{margin:.35em 0;break-inside:avoid}@media(max-width:900px){ul.plinks{columns:2}}@media(max-width:600px){ul.plinks{columns:1}}</style>\n</head>`)
+      .replace('<div id="crumbs"></div>', `<div id="crumbs">${crumbs}</div>`)
+      .replace(/<h1 id="title"[^>]*><\/h1>/, `<h1 id="title">${esc(t.title(name))}</h1>`)
+      .replace('<p id="blurb" class="muted"></p>', `<p id="blurb" class="muted">${esc(blurb)}</p>`)
+      .replace('<div id="subcats"></div>', `<div id="subcats">${sub}</div>`)
+      .replace(/<div id="grid" class="pgrid">[\s\S]*?<\/div><\/div><\/section>/, `<div id="grid" class="pgrid"><div class="static-list">${grid}${others}</div></div></section>`)
+      .replace(/<span id="count" class="muted"><\/span>/, `<span id="count" class="muted">${list.length.toLocaleString(ar ? "ar-EG" : "en-US")} ${t.items}</span>`);
+    if (!html.includes("window.PGS_DEPT") || !html.includes('class="static-list"')) throw new Error("catalog template changed, department page not built: " + f);
+    const h = crypto.createHash("sha1").update(html).digest("hex").slice(0, 12), prev = old.depts && old.depts[f];
+    if (!prev || prev.h !== h || !fs.existsSync(path.join(ROOT, f))) { wr(f, html); changed.push(url); }
+    deptPages[f] = { code: d.code, l, h, d: prev && prev.h === h ? prev.d : today };
+  }
+}
+for (const f of Object.keys((old.depts) || {})) if (!deptPages[f] && fs.existsSync(path.join(ROOT, f))) { fs.unlinkSync(path.join(ROOT, f)); removed++; }
+
+// catalogue landing pages: static department list for crawlers (the script redraws it for people)
+for (const l of ["en", "ar"]) {
+  const f = l === "ar" ? "catalog-ar.html" : "catalog.html"; let src = rd(f);
+  const block = `<!--deps--><div class="subtiles">${depList.map((d) => `<a class="stile" href="${dfile(d.code, l)}"><span>${esc(pk(d, "name", l))}</span></a>`).join("")}</div><!--/deps-->`;
+  src = src.replace(/<div id="subcats">(?:<!--deps-->[\s\S]*?<!--\/deps-->)?<\/div>/, `<div id="subcats">${block}</div>`)
+    .replace(/<h1 id="title" data-t="all_products"><\/h1>/, `<h1 id="title" data-t="all_products">${l === "ar" ? "كل المنتجات" : "All products"}</h1>`);
+  wr(f, src);
+}
 fs.mkdirSync(path.join(ROOT, "tools"), { recursive: true });
-wr(manPath, JSON.stringify({ built: new Date().toISOString(), count: rows.length, pages }, null, 0));
+wr(manPath, JSON.stringify({ built: new Date().toISOString(), count: rows.length, pages, depts: deptPages }, null, 0));
 
 // ---------- sitemap ----------
 let sm = rd("sitemap.xml").replace(/<url>(?:(?!<\/url>)[\s\S])*?(?:product\.html\?id=|\/product-[a-z0-9-]+\.html)(?:(?!<\/url>)[\s\S])*?<\/url>\s*/g, "");
 const smNew = rows.map((p) => { const en = SITE + file(p, "en"), ar = SITE + file(p, "ar"); const alt = `<xhtml:link rel="alternate" hreflang="en" href="${en}"/><xhtml:link rel="alternate" hreflang="ar" href="${ar}"/><xhtml:link rel="alternate" hreflang="x-default" href="${en}"/>`;
   return `<url><loc>${en}</loc><lastmod>${pages[file(p, "en")].d}</lastmod>${alt}</url>\n<url><loc>${ar}</loc><lastmod>${pages[file(p, "ar")].d}</lastmod>${alt}</url>\n`; }).join("");
-sm = sm.replace(/<\/urlset>\s*$/, smNew + "</urlset>\n");
+sm = sm.replace(/<url>(?:(?!<\/url>)[\s\S])*?<loc>[^<]*(?:catalog(?:-ar)?\.html\?d=[^<&]*|\/dept-[a-z0-9_]+(?:-ar)?\.html)<\/loc>(?:(?!<\/url>)[\s\S])*?<\/url>\s*/g, "");
+const smDep = depList.map((d) => { const en = SITE + dfile(d.code, "en"), ar = SITE + dfile(d.code, "ar"); const alt = `<xhtml:link rel="alternate" hreflang="en" href="${en}"/><xhtml:link rel="alternate" hreflang="ar" href="${ar}"/><xhtml:link rel="alternate" hreflang="x-default" href="${en}"/>`;
+  return `<url><loc>${en}</loc><lastmod>${deptPages[dfile(d.code, "en")].d}</lastmod>${alt}</url>\n<url><loc>${ar}</loc><lastmod>${deptPages[dfile(d.code, "ar")].d}</lastmod>${alt}</url>\n`; }).join("");
+sm = sm.replace(/<\/urlset>\s*$/, smDep + smNew + "</urlset>\n");
 wr("sitemap.xml", sm);
 
 // ---------- rewrite legacy product links in other files ----------
@@ -180,7 +262,9 @@ for (const f of fs.readdirSync(ROOT)) {
   const src = rd(f); const isAr = /-ar\.html$/.test(f);
   const out = src.replace(/(https:\/\/www\.pgseg\.com\/)?product\.html\?id=([0-9a-f-]{36})((?:&amp;|&)lang=(ar|en))?/g, (m, abs, id, _q, lg) => {
     const p = byId[id]; if (!p) return m; relinked++; return (abs || "") + file(p, lg ? lg : isAr ? "ar" : "en"); });
-  if (out !== src) wr(f, out);
+  const out2 = out.replace(/(https:\/\/www\.pgseg\.com\/)?catalog(-ar)?\.html\?d=([a-z0-9_]+)(?=["'<\s)#]|$)/gm, (m, abs, a2, code) => {
+    if (!byDep[code]) return m; relinked++; return (abs || "") + dfile(code, a2 || isAr ? "ar" : "en"); });
+  if (out2 !== src) wr(f, out2);
 }
 
 // ---------- IndexNow (Bing, Yandex, Seznam; Google ignores it) ----------
@@ -192,4 +276,4 @@ if (keyFile && changed.length && !OFFLINE) {
     console.log("IndexNow", r.status);
   }
 }
-console.log(`products ${rows.length}, pages written ${changed.length}, removed ${removed}, links rewritten ${relinked}`);
+console.log(`departments ${depList.length}, products ${rows.length}, pages written ${changed.length}, removed ${removed}, links rewritten ${relinked}`);
