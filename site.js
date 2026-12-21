@@ -73,7 +73,8 @@ const Site = {
   L(href) {
     if (!href || /^(https?:|mailto:|tel:|#|javascript:)/i.test(href)) return href;
     const m = href.match(/^([a-z0-9-]+)\.html(.*)$/i); if (!m) return href;
-    let [, name, rest] = m; const isAr = /-ar$/.test(name) && this.AR.includes(name.slice(0, -3)); const base = isAr ? name.slice(0, -3) : name;
+    let [, name, rest] = m;
+    const dm = /^catalog(-ar)?$/.test(name) && rest.match(/^\?d=([a-z0-9_]+)$/i); if (dm) return "dept-" + dm[1] + (this.lang === "ar" ? "-ar" : "") + ".html"; const isAr = /-ar$/.test(name) && this.AR.includes(name.slice(0, -3)); const base = isAr ? name.slice(0, -3) : name;
     if (this.lang === "ar") {
       if (this.AR.includes(base)) return base + "-ar.html" + rest;
       if (base === "product" && !/[?&]lang=/.test(rest)) return "product.html" + (rest.startsWith("?") ? rest + "&lang=ar" : "?lang=ar" + rest);
@@ -88,7 +89,9 @@ const Site = {
   t(k) { return (DICT[this.lang] && DICT[this.lang][k]) || DICT.en[k] || k; },
   pick(row, base) { if (!row) return ""; return (this.lang === "ar" ? row[base + "_ar"] : row[base + "_en"]) || row[base + "_en"] || row[base + "_ar"] || ""; },
   esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); },
-  q(k) { return new URLSearchParams(location.search).get(k); },
+  q(k) { const v = new URLSearchParams(location.search).get(k); return v != null ? v : (k === "d" && window.PGS_DEPT) || null; },
+  /** page title: full brand when it fits in 60 characters, short brand otherwise */
+  title(t) { const ar = this.lang === "ar"; const full = t + (ar ? " | بالم للتوريدات العامة" : " | Palm General Supply"); return full.length <= 60 ? full : t + (ar ? " | بالم" : " | PGS"); },
   /** static product page URL; must match tools/build-products.mjs */
   purl(p, l) { const s = (String(p.name_en || "item").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60).replace(/-+$/, "") || "item") + "-" + p.id.slice(0, 8); return "product-" + s + ((l || this.lang) === "ar" ? "-ar" : "") + ".html"; },
   setLang(l) { try { localStorage.setItem("pt_lang", l); } catch (e) {} const alt = document.documentElement.getAttribute("data-alt-" + l); if (alt) { location.href = alt + (/blog-/.test(alt) ? "" : location.search + location.hash); return; } if (/[?&]lang=/.test(location.search) || /product\.html$/.test(location.pathname)) { const u = new URL(location.href); u.searchParams.set("lang", l); location.href = u.toString(); return; } this.lang = l; this.apply(); document.dispatchEvent(new Event("langchange")); },
@@ -256,7 +259,7 @@ const Site = {
   },
   postCard(p) {
     const d = new Date(p.date + "T00:00:00").toLocaleDateString(this.lang === "ar" ? "ar-EG" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
-    return `<article class="bcard"><a class="bcard-img" href="blog-${p.slug}${this.lang === "ar" ? "-ar" : ""}.html" tabindex="-1" aria-hidden="true"><img src="${p.img}" alt="" loading="lazy" /></a><div class="bcard-body"><time datetime="${p.date}">${d}</time><h3><a href="blog-${p.slug}${this.lang === "ar" ? "-ar" : ""}.html">${this.esc(this.tx(p.title))}</a></h3><p>${this.esc(this.tx(p.excerpt))}</p></div></article>`;
+    return `<article class="bcard"><a class="bcard-img" href="blog-${p.slug}${this.lang === "ar" ? "-ar" : ""}.html" tabindex="-1" aria-hidden="true"><img src="${p.img}" alt="${this.esc(this.tx(p.title))}" loading="lazy" /></a><div class="bcard-body"><time datetime="${p.date}">${d}</time><h3><a href="blog-${p.slug}${this.lang === "ar" ? "-ar" : ""}.html">${this.esc(this.tx(p.title))}</a></h3><p>${this.esc(this.tx(p.excerpt))}</p></div></article>`;
   },
   crumbs(items) { return `<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">${this.t("home")}</a>${items.map((x) => `<span aria-hidden="true">›</span>${x.href ? `<a href="${x.href}">${this.esc(x.label)}</a>` : `<span>${this.esc(x.label)}</span>`}`).join("")}</nav>`; },
   footer() {
@@ -307,6 +310,7 @@ ICONS.search = '<circle cx="21" cy="21" r="13"/><path d="M31 31l11 11"/>';
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-pre]").forEach((n) => n.remove());
   const mm = document.getElementById("main"); if (mm) for (const n of mm.childNodes) if (n.nodeType === 8 && n.data.startsWith("pmorig:")) { mm.innerHTML = n.data.slice(7, -7).replace(/&#45;&#45;/g, "--"); break; }
+  try { const dq = location.search.match(/^\?d=([a-z0-9_]+)$/i); if (dq && /\/catalog(-ar)?\.html$/.test(location.pathname)) { const c = document.querySelector('link[rel="canonical"]'); if (c) c.href = "https://www.pgseg.com/dept-" + dq[1] + (Site.lang === "ar" ? "-ar" : "") + ".html"; } } catch (e) {}
   Site.fixLinks(); try { new MutationObserver((ms) => { for (const m of ms) m.addedNodes.forEach((n) => { if (n.nodeType === 1) { if (n.matches && n.matches("a[href],form[action]")) Site.fixLinks(n.parentNode || document); else Site.fixLinks(n); } }); }).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
   document.body.insertAdjacentHTML("afterbegin", Site.header());
   document.body.insertAdjacentHTML("beforeend", Site.footer());

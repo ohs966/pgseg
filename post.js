@@ -5,7 +5,7 @@
     const S = window.Site; const slug = document.body.dataset.slug; const p = (window.POSTS || []).find((x) => x.slug === slug); if (!p) return;
     const ar = S.lang === "ar"; const tx = (o) => S.tx(o);
     const d = new Date(p.date + "T00:00:00").toLocaleDateString(ar ? "ar-EG" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
-    document.title = tx(p.title) + (ar ? " | بالم للتوريدات العامة" : " | Palm General Supply");
+    document.title = S.title ? S.title(tx(p.title)) : tx(p.title) + (ar ? " | بالم للتوريدات العامة" : " | Palm General Supply");
     const body = (p.body[S.lang] || p.body.en).map(([h, t]) => (h ? `<h2>${S.esc(h)}</h2>` : "") + `<p>${S.esc(t)}</p>`).join("");
     const faq = (p.faq || []).length ? `<section class="faq"><h2>${ar ? "أسئلة شائعة" : "Frequently asked questions"}</h2>${p.faq.map((f) => `<details><summary>${S.esc(tx(f.q))}</summary><p>${S.esc(tx(f.a))}</p></details>`).join("")}</section>` : "";
     const others = (window.POSTS || []).filter((x) => x.slug !== slug);
