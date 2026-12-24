@@ -3,8 +3,8 @@
 window.PALM = {
   supabaseUrl: "https://gsgniarlokepcsagvvmq.supabase.co",
   supabaseAnonKey: "sb_publishable_bI8glK6s6T_UX5IWrvhJHQ_ThWSOp1j",
-  phone: "+20 111 373 6556",
-  phone2: "+20 101 394 8606",
+  phone: "+20 101 394 8606",
+  phone2: "", // second call number (empty = not shown)
   whatsapp: "+20 120 088 8788", // WhatsApp chats go here; phone and phone2 are for calls
   email: "Sales@pgseg.com",
   linkedin: "https://www.linkedin.com/company/pgseg", instagram: "https://www.instagram.com/pgs.egypt/", facebook: "https://www.facebook.com/palmgeneralsupply.egypt", // paste profile links here and the icons appear in the footer
@@ -272,7 +272,7 @@ const Site = {
       <div class="fbrand"><img src="img/pgs-logo-white.png" alt="PGS" width="44" height="44" /><span>${ar ? "بالم للتوريدات العامة" : "PALM GENERAL SUPPLY"}</span><p data-t="f_tag"></p>
         <form class="news" id="newsform"><label for="newsemail">${ar ? "اشترك في النشرة لتصلك العروض والمقالات الجديدة" : "Get new offers and articles by email"}</label><div class="news-row"><input id="newsemail" name="email" type="email" required dir="ltr" placeholder="name@company.com" /><button class="btn light sm" type="submit">${ar ? "اشترك" : "Sign up"}</button></div><p class="news-msg" id="newsmsg" role="status"></p></form>
         <div class="social">${soc}</div>
-        <p class="fcontact fnums">${[PALM.phone, PALM.phone2].map((p) => `<span class="numrow"><a href="tel:${p.replace(/\s/g, "")}" dir="ltr">${p}</a>${this.nbtn("call", "tel:" + p.replace(/\s/g, ""))}</span>`).join("")}<span class="numrow"><a href="https://wa.me/${wa}" dir="ltr" target="_blank" rel="noopener">${PALM.whatsapp || PALM.phone}</a>${this.nbtn("wa", "https://wa.me/" + wa)}</span><span class="numrow"><a href="mailto:${PALM.email}">${PALM.email}</a></span></p><p class="fcontact"><a class="frfx" href="rfq.html">${ar ? "أرسل طلب عرض سعر أو مقترح أو معلومات (RFQ / RFP / RFI)" : "Send an RFQ, RFP or RFI"} ›</a> · <a class="frfx" href="products.html">${ar ? "دليل كل المنتجات" : "All products A to Z"} ›</a></p></div>
+        <p class="fcontact fnums">${[PALM.phone, PALM.phone2].filter(Boolean).map((p) => `<span class="numrow"><a href="tel:${p.replace(/\s/g, "")}" dir="ltr">${p}</a>${this.nbtn("call", "tel:" + p.replace(/\s/g, ""))}</span>`).join("")}<span class="numrow"><a href="https://wa.me/${wa}" dir="ltr" target="_blank" rel="noopener">${PALM.whatsapp || PALM.phone}</a>${this.nbtn("wa", "https://wa.me/" + wa)}</span><span class="numrow"><a href="mailto:${PALM.email}">${PALM.email}</a></span></p><p class="fcontact"><a class="frfx" href="rfq.html">${ar ? "أرسل طلب عرض سعر أو مقترح أو معلومات (RFQ / RFP / RFI)" : "Send an RFQ, RFP or RFI"} ›</a> · <a class="frfx" href="products.html">${ar ? "دليل كل المنتجات" : "All products A to Z"} ›</a></p></div>
       <div><h3 data-t="f_pages"></h3><div id="footdeps"></div><a href="catalog.html">${ar ? "كل المنتجات" : "All products"} ›</a></div>
       ${cols}
     </div><div class="wrap foot-bot"><span>© ${new Date().getFullYear()} Palm General Supply</span><span>${(window.NAV_PAGES || []).slice(0, 2).map(([k, l]) => `<a href="${k}.html">${this.esc(this.tx(l))}</a>`).join(" · ")}</span></div></footer>`;

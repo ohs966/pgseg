@@ -53,7 +53,7 @@
     if (P.faq) h += `<div class="faq">` + P.faq.map(([q, a]) => `<details><summary>${S.esc(tx(q))}</summary><p>${S.esc(tx(a))}</p></details>`).join("") + `</div>`;
     if (P.contact) h += `<div class="ct-grid"><div class="ct-cards">
         <a class="ct-card" href="tel:${PALM.phone.replace(/\s/g, "")}">${icon("chat", 28)}<span>${S.t("c_call")}</span><b dir="ltr">${PALM.phone}</b>${S.nbtn("call")}</a>
-        <a class="ct-card" href="tel:${PALM.phone2.replace(/\s/g, "")}">${icon("chat", 28)}<span>${S.lang === "ar" ? "موبايل" : "Mobile"}</span><b dir="ltr">${PALM.phone2}</b>${S.nbtn("call")}</a>
+        ${PALM.phone2 ? `<a class="ct-card" href="tel:${PALM.phone2.replace(/\s/g, "")}">${icon("chat", 28)}<span>${S.lang === "ar" ? "موبايل" : "Mobile"}</span><b dir="ltr">${PALM.phone2}</b>${S.nbtn("call")}</a>` : ""}
         <a class="ct-card" href="https://wa.me/${wa}">${icon("chat", 28)}<span>${S.t("c_wa")}</span><b dir="ltr">${PALM.whatsapp || PALM.phone}</b>${S.nbtn("wa")}</a>
         <a class="ct-card" href="mailto:${PALM.email}">${icon("paper", 28)}<span>${S.t("c_mail")}</span><b>${PALM.email}</b></a>
         <div class="ct-card">${icon("truck", 28)}<span>${S.lang === "ar" ? "مواعيد العمل" : "Working hours"}</span><b>${S.lang === "ar" ? "الأحد إلى الخميس، 9 ص إلى 6 م" : "Sunday to Thursday, 9 am to 6 pm"}</b></div>
