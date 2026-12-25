@@ -117,7 +117,9 @@ const Site = {
       "fasteners", "safety", "tools", "abrasives", "construction", "hardware", "oil_gas", "pharma", "marine", "glazing", "plumbing"];
     if (OUT.indexOf(p.sector_code || "") >= 0) return true;
     // anything made of steel or used for steel
-    return /\b(steel|stainless)\b/i.test(String(p.name_en || ""));
+    if (/\b(steel|stainless)\b/i.test(String(p.name_en || ""))) return true;
+    // single items asked for on WhatsApp and set out of stock (Dec 2026): waste bins and containers, elastic band
+    return /\b(pedal bin|recycling bin|waste bin|litter bin|waste container|elastic)\b/i.test(String(p.name_en || ""));
   },
   /* OOS_END */
   /** small Call / WhatsApp pill shown next to phone numbers; tag "a" makes it its own link */
